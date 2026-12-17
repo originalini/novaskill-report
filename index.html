@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaSkill — свой отдел продаж или аутсорсинг?</title>
+  <meta name="description" content="Отчёт о продажах NovaSkill за июнь–август 2026 года. Динамика обращений, конверсия, расчёт штата и план перехода на свою команду.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23644bf5' d='M1 30V2h8l14 16V2h8v28h-8L9 14v16Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="3"/>
+      <path d="M7.5 3v4m9-4v4M3 10h18m-13 4h.1m3.9 0h.1m3.9 0h.1M8 17.5h.1m3.9 0h.1"/>
+    </symbol>
+    <symbol id="team" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.5"/>
+      <path d="M2.5 20v-1.6c0-2.5 2.5-4 5-4H11c2.6 0 4.7 1.6 4.7 4V20m.3-15.5a3.5 3.5 0 0 1 0 6.8M18 14.7c2.1.5 3.5 1.8 3.5 4V20"/>
+    </symbol>
+    <symbol id="fire" viewBox="0 0 24 24">
+      <path d="M12 2c1 5-6.2 7.3-6.2 12.2a6.7 6.7 0 0 0 13.4 0c0-2.5-1.1-5.3-3.1-7.5 0 2.1-1 3.7-2 4.4C15.3 7 14.7 4.8 12 2Z"/>
+      <path d="M12.5 14c.2 1.6-2.5 2.8-2.5 4.6a2.5 2.5 0 1 0 5 0c0-1.4-1-3.1-2.5-4.6Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="trend" viewBox="0 0 24 24">
+      <path d="m3 17 6.5-6.5 4 4L21 7m-6 0h6v6"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24">
+      <path d="M20.7 14.3A9 9 0 0 1 9.7 3.2a9 9 0 1 0 11 11.1ZM18 3v5m-2.5-2.5h5"/>
+    </symbol>
+    <symbol id="bolt" viewBox="0 0 24 24">
+      <path d="m13.5 2-10 12h7l-1 8 11-13h-8Z"/>
+    </symbol>
+    <symbol id="clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/>
+    </symbol>
+    <symbol id="info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.2"/>
+    </symbol>
+    <symbol id="target" viewBox="0 0 24 24">
+      <path d="M21 12a9 9 0 1 1-9-9m4.5 9a4.5 4.5 0 1 1-4.5-4.5M12 12l5-5m0 0V4l3-3v3h3l-3 3Z"/>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="brand">
+        <svg width="37" height="36" viewBox="0 0 37 36" aria-hidden="true">
+          <path fill="#846dff" d="M1 34V8a6 6 0 0 1 6-6h4v26a6 6 0 0 1-6 6Z"/>
+          <path fill="#5740e4" d="M26 34V8a6 6 0 0 1 6-6h4v26a6 6 0 0 1-6 6Z"/>
+          <path fill="#6950ff" d="M1.9 4.8A6 6 0 0 1 7 2h4l24.1 29.2A6 6 0 0 1 30 34h-4Z"/>
+        </svg>
+        NovaSkill
+      </div>
+      <span class="report-name">Аналитика продаж</span>
+      <span class="period"><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Июнь — август 2026</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#trend"/></svg>Главный вывод</div>
+        <h1 id="headline">Свой отдел продаж —<br><span>да, но поэтапно</span></h1>
+        <p>NovaSkill продаёт онлайн-программы через вебинары. Поток растёт,
+          <strong>64% контактов</strong> приходят с&nbsp;18:30 до&nbsp;22:30. Соберите команду из
+          <strong>10–12 менеджеров</strong> с вечерними сменами. Начните с горячих заявок —
+          <strong>43%</strong> из них доходят до полной оплаты за 14 дней. Подрядчика временно оставьте на пики запусков.</p>
+        <button class="primary" type="button" data-recommendation aria-haspopup="dialog">
+          Показать рекомендацию <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- Иллюстрация к выводу. Числовой график построен отдельно по данным за три месяца. -->
+        <svg viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="87" height="38" patternUnits="userSpaceOnUse">
+              <path d="M0 19 43.5 0 87 19 43.5 38Z" stroke="#fff" stroke-width="1.2"/>
+            </pattern>
+            <radialGradient id="fade">
+              <stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </radialGradient>
+            <mask id="floor">
+              <ellipse cx="273" cy="274" rx="360" ry="175" fill="url(#fade)"/>
+            </mask>
+            <filter id="blur" x="-60%" y="-150%" width="220%" height="400%">
+              <feGaussianBlur stdDeviation="11"/>
+            </filter>
+            <linearGradient id="left-face">
+              <stop stop-color="#a197ff"/><stop offset=".08" stop-color="#bdbaff"/>
+              <stop offset=".62" stop-color="#9580ff"/><stop offset=".94" stop-color="#795afa"/>
+              <stop offset="1" stop-color="#baa7ff"/>
+            </linearGradient>
+            <linearGradient id="right-face" x1="0" y1="0" x2="1" y2=".15">
+              <stop stop-color="#967bff"/><stop offset=".08" stop-color="#4f2bf2"/>
+              <stop offset=".61" stop-color="#5531f0"/><stop offset=".93" stop-color="#7452fc"/>
+              <stop offset="1" stop-color="#c1b6ff"/>
+            </linearGradient>
+            <linearGradient id="lit-face" x1=".3" y1="1" x2=".6" y2="0">
+              <stop stop-color="#3513db" stop-opacity=".75"/><stop offset=".55" stop-color="#7455fc" stop-opacity=".15"/>
+              <stop offset="1" stop-color="#fff" stop-opacity=".35"/>
+            </linearGradient>
+            <linearGradient id="top-face" x1="0" y1=".1" x2="1" y2=".9">
+              <stop stop-color="#eeebff"/><stop offset=".48" stop-color="#b7aaff"/><stop offset="1" stop-color="#846aff"/>
+            </linearGradient>
+            <linearGradient id="arrow-front" x1="0" y1="1" x2=".95" y2=".1">
+              <stop stop-color="#cabfff"/><stop offset=".35" stop-color="#9274ff"/><stop offset=".7" stop-color="#6842f7"/><stop offset="1" stop-color="#8665ff"/>
+            </linearGradient>
+            <linearGradient id="arrow-side">
+              <stop stop-color="#aea1ff"/><stop offset=".63" stop-color="#4625db"/><stop offset="1" stop-color="#3514c9"/>
+            </linearGradient>
+            <path id="cap" d="M-59-28Q-65-31-58-34L-6-56Q0-58.5 7-56L58-34Q65-31 59-28L7-5Q0-2-7-5Z"/>
+            <g id="column">
+              <path d="M-62-31V-185H62V-31Q62-29 58-27L7-4Q0-1-7-4L-58-27Q-62-29-62-31Z" fill="url(#left-face)"/>
+              <path d="M0-2V-185H62V-31Q62-29 58-27L7-4Q4-2 0-2Z" fill="url(#right-face)"/>
+              <path d="M-62-31V-185H62V-31Q62-29 58-27L7-4Q0-1-7-4L-58-27Q-62-29-62-31Z" fill="url(#lit-face)"/>
+              <path d="M-61-181V-32Q-61-29-57-28L-6-5Q0-2 6-5L57-28Q61-29 61-32V-181M0-159V-4" stroke="white" stroke-opacity=".62" stroke-width="1.4"/>
+            </g>
+            <g id="lid">
+              <use href="#cap" fill="url(#top-face)" stroke="white" stroke-width="1.5"/>
+              <path d="M-56-26-6-4Q0-1 6-4L56-26" stroke="#fff" stroke-width="2.5" opacity=".64"/>
+            </g>
+            <clipPath id="cut">
+              <path d="M-62-31-61 152 61 152 62-31 0-4Z"/>
+            </clipPath>
+            <g id="growth-arrow">
+              <path d="M25 193Q192 161 286 66L267 59Q262 56 269 52L344 27Q350 25 349 32L328 106Q327 112 322 107L309 89Q194 184 25 193Z"/>
+            </g>
+            <path id="star" d="M0-14C1-3 3-1 13 0 3 1 1 4 0 14-1 4-3 1-13 0-3-1-1-3 0-14Z"/>
+          </defs>
+          <path d="M-100 0H620V360H-100Z" fill="url(#grid)" mask="url(#floor)"/>
+          <ellipse cx="268" cy="280" rx="197" ry="35" transform="rotate(-13 268 280)" fill="#5737db" opacity=".25" filter="url(#blur)"/>
+          <g transform="translate(386 112)">
+            <g clip-path="url(#cut)"><use href="#column" y="151"/></g>
+            <use href="#lid"/>
+          </g>
+          <g transform="translate(297 170)" opacity=".91">
+            <g clip-path="url(#cut)"><use href="#column" y="117"/></g>
+            <use href="#lid"/>
+          </g>
+          <g transform="translate(208 226)" opacity=".77">
+            <g clip-path="url(#cut)"><use href="#column" y="85"/></g>
+            <use href="#lid"/>
+          </g>
+          <g transform="translate(119 279)" opacity=".6">
+            <g clip-path="url(#cut)"><use href="#column" y="56"/></g>
+            <use href="#lid"/>
+          </g>
+          <use href="#growth-arrow" transform="translate(4 13)" fill="#6450e8" opacity=".26" filter="url(#blur)"/>
+          <path d="M25 193Q194 184 309 89L322 107 328 106 348 27 355 33Q357 35 355 41L334 113Q333 118 327 114L311 99Q199 192 32 198Z" fill="url(#arrow-side)"/>
+          <use href="#growth-arrow" fill="url(#arrow-front)" stroke="#fff" stroke-opacity=".7" stroke-width="1.1"/>
+          <g fill="#fff">
+            <use href="#star" transform="translate(118 99) scale(1.05)"/>
+            <use href="#star" transform="translate(467 170) scale(.92)"/>
+            <use href="#star" transform="translate(253 301) scale(.65)"/>
+          </g>
+          <use href="#star" transform="translate(145 80) scale(.54)" fill="#987cff"/>
+        </svg>
+        <div class="team-tag">
+          <svg class="icon" aria-hidden="true"><use href="#team"/></svg>
+          <div><b>10–12</b>менеджеров</div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="flow-title">
+      <div class="section-heading">
+        <h2 id="flow-title">Динамика потока</h2>
+        <div class="segments" role="group" aria-label="Месяц отчёта" id="months">
+          <button type="button" data-month="0" aria-pressed="false">Июнь</button>
+          <button type="button" data-month="1" aria-pressed="false">Июль</button>
+          <button type="button" data-month="2" aria-pressed="true">Август</button>
+        </div>
+      </div>
+      <div class="flow">
+        <div class="kpis" aria-live="polite" aria-atomic="true">
+          <div class="card kpi">
+            <h3><span class="tile"><svg class="icon" aria-hidden="true"><use href="#team"/></svg></span>Новые тёплые контакты</h3>
+            <div class="metric">
+              <strong id="warm"></strong><span>в день</span>
+              <span class="growth" id="warm-delta"></span>
+            </div>
+          </div>
+          <div class="card kpi">
+            <h3><span class="tile hot"><svg class="icon" aria-hidden="true"><use href="#fire"/></svg></span>Горячие заявки</h3>
+            <div class="metric">
+              <strong id="hot"></strong><span>в день</span>
+              <span class="growth" id="hot-delta"></span>
+            </div>
+          </div>
+        </div>
+        <figure class="card chart">
+          <figcaption class="chart-caption">
+            <div class="legend">
+              <span>Тёплые контакты</span><span>Горячие заявки</span>
+            </div>
+            <span id="ratio"></span>
+          </figcaption>
+          <svg id="trend-chart" role="img"></svg>
+        </figure>
+      </div>
+      <div class="card facts">
+        <div><svg class="icon" aria-hidden="true"><use href="#moon"/></svg><p><strong>64% контактов</strong>вечером с 18:30 до 22:30</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg><p><strong>7 дней в неделю</strong>работает отдел продаж</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#bolt"/></svg><p><strong>Пик обычно длится 2 дня</strong>в среднем 420 новых контактов в день</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#trend"/></svg><p><strong>Максимум за день</strong>690 контактов и 86 горячих заявок</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="outsourcing-title">
+      <div class="section-heading">
+        <h2 id="outsourcing-title">Где теряются продажи</h2>
+      </div>
+      <div class="pair">
+        <div class="card panel">
+          <h3><span class="tile"><svg class="icon" aria-hidden="true"><use href="#team"/></svg></span>Команда подрядчика</h3>
+          <dl class="rows">
+            <div><dt>Менеджеров в штате</dt><dd>12</dd></div>
+            <div><dt>В среднем в смене</dt><dd>9,2</dd></div>
+            <div><dt>Попыток звонка</dt><dd>96</dd></div>
+            <div><dt>Сообщений</dt><dd>118</dd></div>
+            <div><dt>На телефоне, включая гудки</dt><dd>128 мин</dd></div>
+            <div><dt>Зафиксированная активность</dt><dd>6,2 ч</dd></div>
+          </dl>
+          <p class="note">Звонки, сообщения и время указаны на одного менеджера в день.</p>
+        </div>
+        <div class="card panel response">
+          <h3><span class="tile danger"><svg class="icon" aria-hidden="true"><use href="#clock"/></svg></span>Скорость ответа</h3>
+          <div class="delay"><strong>8 ч 40 мин</strong>медиана первого касания</div>
+          <div class="speed">
+            <p>Получают ответ за 15 минут <b>6%</b></p>
+            <div class="track"><span style="width: 6%"></span></div>
+            <p>Получают ответ за 3 рабочих часа <b>34%</b></p>
+            <div class="track"><span style="width: 34%"></span></div>
+          </div>
+          <p class="warning"><svg class="icon" aria-hidden="true"><use href="#info"/></svg>
+            <span>На <strong>65% входящих сообщений</strong> первой отвечает автоматика. Менеджер подключается позже или не подключается совсем.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="funnel-title">
+      <div class="section-heading">
+        <h2 id="funnel-title">Воронка конверсии</h2>
+        <div class="segments" role="group" aria-label="Тип обращений" id="audiences">
+          <button type="button" aria-pressed="true" data-audience="warm">Тёплые контакты</button>
+          <button type="button" aria-pressed="false" data-audience="hot">Горячие заявки</button>
+        </div>
+      </div>
+      <div class="card panel conversion">
+        <ol id="funnel" aria-live="polite" aria-atomic="true"></ol>
+        <aside class="insight">
+          <strong>В 6,1 раза</strong>
+          <h3>выше конверсия горячих заявок в полную оплату</h3>
+          <p>43% против 7% у тёплых контактов. Поэтому задержка ответа на 8&nbsp;ч 40&nbsp;мин после вечернего вебинара дороже всего обходится на горячих заявках.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section aria-labelledby="calculator-title">
+      <div class="section-heading">
+        <h2 id="calculator-title">Калькулятор штата</h2>
+      </div>
+      <div class="card panel calculator">
+        <div class="controls">
+          <label for="shift">Менеджеров в смене (N)</label>
+          <div class="stepper">
+            <button type="button" id="minus" aria-label="Убрать одного менеджера">−</button>
+            <output id="count" for="shift">7</output>
+            <button type="button" id="plus" aria-label="Добавить одного менеджера">+</button>
+          </div>
+          <input type="range" min="4" max="12" step="1" value="7" id="shift">
+          <div class="ticks" aria-hidden="true">
+            <span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+          </div>
+          <p>Поток требует <b>48&nbsp;ч</b> полезной работы в день, или <b>336&nbsp;ч</b> за 7 дней. При графике 5/2 у менеджера <b>7&nbsp;ч</b> за смену, <b>35&nbsp;ч</b> в неделю.</p>
+        </div>
+        <div class="results" aria-live="polite" aria-atomic="true">
+          <dl class="rows">
+            <div><dt>Доступно / нужно в день</dt><dd><span id="capacity"></span> ч / 48 ч <span id="difference"></span></dd></div>
+            <div><dt>Нагрузка на менеджера в день</dt><dd id="load"></dd></div>
+            <div><dt>Штат при графике 5/2</dt><dd id="staff"></dd></div>
+          </dl>
+          <p class="per-manager">На менеджера за день <span id="scenario-month"></span></p>
+          <div class="averages">
+            <span>Тёплые <b id="warm-average"></b></span>
+            <span>Горячие <b id="hot-average"></b></span>
+          </div>
+        </div>
+        <div class="diagnosis" role="status">
+          <strong id="status"></strong>
+          <p id="diagnostic"></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="plan-title">
+      <div class="section-heading">
+        <h2 id="plan-title">Свой штат и план перехода</h2>
+      </div>
+      <div class="totals">
+        <div class="card">
+          <h3>Менеджеров в смене</h3>
+          <strong>7</strong>
+          <p>48&nbsp;ч в день / 7&nbsp;ч за смену ≈ 6,86. Округляем вверх до 7 человек.</p>
+        </div>
+        <div class="card">
+          <h3>Базовый штат при 5/2</h3>
+          <strong>10</strong>
+          <p>По часам за неделю 336 / 35 = 9,6. По целым сменам 49 / 5 = 9,8. Нужно 10 человек.</p>
+        </div>
+        <div class="card recommended">
+          <h3>Штат с резервом</h3>
+          <strong>12</strong><span>+2 человека · +20%</span>
+          <p>Подмена на время отпусков, больничных и двухдневных пиков запусков.</p>
+        </div>
+      </div>
+      <p class="note schedule">При 6 сменах по 7 ч (42 ч в неделю) минимум составил бы 8–9 человек. Чтобы снизить риск выгорания, планируем график 5/2.</p>
+      <div class="card panel plan">
+        <h3>Как перейти на свою команду</h3>
+        <ol class="steps">
+          <li>
+            <strong>Нанять 10 менеджеров и ещё 2 в резерв</strong>
+            <p>Часть смен сдвинуть на 14:00–23:00, чтобы охватить 64% контактов, которые приходят с 18:30 до 22:30.</p>
+          </li>
+          <li>
+            <strong>Первыми забрать горячие заявки</strong>
+            <p>Назначить ответственных за обращения после вебинаров. Медиана времени до первого ответа — 8&nbsp;ч 40&nbsp;мин. Цель — отвечать меньше чем за 15&nbsp;минут.</p>
+          </li>
+          <li>
+            <strong>Подключать подрядчика только на пиках запусков</strong>
+            <p>На два дня пика временно передавать подрядчику избыток обращений. В среднем за день пика приходит 420 новых контактов, максимум — 690. Настроить передачу диалогов менеджеру после автоответа. Сейчас с него начинается обработка 65% входящих сообщений.</p>
+          </li>
+        </ol>
+        <button class="primary" type="button" data-recommendation aria-haspopup="dialog">
+          Показать рекомендацию <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <strong>NovaSkill</strong>
+    <p>Источники — условные данные CRM, телефонии и платформы курса за июнь–август 2026 года.</p>
+  </footer>
+
+  <dialog id="recommendation" aria-labelledby="decision-title">
+    <div class="dialog-body">
+      <button class="close" type="button" aria-label="Закрыть рекомендацию" autofocus>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+      </button>
+      <div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#target"/></svg>Рекомендация</div>
+      <h2 id="decision-title">Переходить поэтапно</h2>
+      <p>С июня по август число тёплых контактов выросло с 92 до 176 в день, а горячих заявок — с 9 до 18.</p>
+      <p>Вечером приходит <b>64% контактов</b>, но за 15 минут ответ получают лишь 6%. При медиане ожидания 8&nbsp;ч 40&nbsp;мин особенно велик риск потерять горячие заявки. Они приводят к оплате в 6,1 раза чаще, чем тёплые контакты (43% против 7%).</p>
+      <ol class="steps">
+        <li><strong>Собрать команду из 10–12 менеджеров</strong>
+          <p>На графике 5/2 нужны 10 человек, чтобы каждый день работали семеро, и ещё 2 для подмены. Часть смен сдвинуть на 14:00–23:00.</p></li>
+        <li><strong>Начать с горячих заявок</strong>
+          <p>Цель — отвечать меньше чем за 15 минут. Проверять, что после автоответа в диалог вступает менеджер.</p></li>
+        <li><strong>Перевести остальной поток</strong>
+          <p>Временно привлекать подрядчика только на два дня пика запуска, когда поток может достигать 690 контактов и 86 горячих заявок за день.</p></li>
+      </ol>
+      <button class="primary close-action" type="button">Закрыть</button>
+    </div>
+  </dialog>
+</body>
+</html>
